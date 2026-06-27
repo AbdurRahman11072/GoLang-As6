@@ -1,0 +1,7 @@
+.env
+tmp/
+*.exe
+.claude/
+.puku/
+.qodo/
+.ps1
